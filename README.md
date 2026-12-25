@@ -4,6 +4,14 @@
 
 ![Mercedes-Benz T1 · 611](previewimage.png)
 
+## History
+
+In September 1981 Mercedes-Benz extended the T1 family upwards with the 407 D, 409 D and petrol-engined 410. With a gross vehicle weight of **4.6 tonnes**, the 611 series gave operators room for heavier bodies and equipment while retaining the compact cab of the smaller Bremen transporters.
+
+Twin rear wheels are the easiest way to recognise the heavier chassis. They spread the load at the back, where a box body, a full cargo compartment or permanently installed equipment placed much of the weight. The 407 D used a four-cylinder diesel, while the 409 D drew on the three-litre, five-cylinder OM 617.
+
+The 1989 engine programme brought the 2.9-litre five-cylinder 410 D. In the final years of the range, the heavier T1 could be found working as anything from a long box van to a high-roof fire appliance. The Sprinter succeeded it in 1995.
+
 ## Installation
 
 1. [Download 900000611.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-611/raw/refs/heads/main/production/900000611.zip).
