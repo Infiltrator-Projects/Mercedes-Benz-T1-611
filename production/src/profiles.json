@@ -1,0 +1,68 @@
+{
+  "kind": "truck",
+  "map": {
+    "bm611_407d_box_van": "t611",
+    "bm611_407d_long_box_van": "t611",
+    "bm611_407d_long_covered_flatbed": "t611",
+    "bm611_407d_long_flatbed": "t611",
+    "bm611_407d_long_reefer": "t611",
+    "bm611_407d_refrigerated_van": "t611",
+    "bm611_407d_fire_engine": "t611",
+    "bm611_407d_high_fire": "t611",
+    "bm611_408d_box_van": "t611",
+    "bm611_408d_long_box_van": "t611",
+    "bm611_408d_long_covered_flatbed": "t611",
+    "bm611_408d_long_flatbed": "t611",
+    "bm611_408d_long_reefer": "t611",
+    "bm611_408d_refrigerated_van": "t611",
+    "bm611_408d_fire_engine": "t611",
+    "bm611_408d_high_fire": "t611",
+    "bm611_409d_box_van": "t611",
+    "bm611_409d_long_box_van": "t611",
+    "bm611_409d_long_covered_flatbed": "t611",
+    "bm611_409d_long_flatbed": "t611",
+    "bm611_409d_long_reefer": "t611",
+    "bm611_409d_refrigerated_van": "t611",
+    "bm611_409d_fire_engine": "t611",
+    "bm611_409d_high_fire": "t611",
+    "bm611_410d_box_van": "t611",
+    "bm611_410d_long_box_van": "t611",
+    "bm611_410d_long_covered_flatbed": "t611",
+    "bm611_410d_long_flatbed": "t611",
+    "bm611_410d_long_reefer": "t611",
+    "bm611_410d_refrigerated_van": "t611",
+    "bm611_410d_fire_engine": "t611",
+    "bm611_410d_high_fire": "t611"
+  },
+  "profiles": {
+    "t611": {
+      "side": [
+        62,
+        55,
+        85,
+        50,
+        87,
+        44,
+        94,
+        41,
+        99,
+        32,
+        102,
+        29,
+        118,
+        29,
+        120,
+        27,
+        150,
+        27,
+        155,
+        31,
+        157,
+        52
+      ],
+      "references": [
+        "https://www.kleinanzeigen.de/s-anzeige/mercedes-t1-410d-4x4-iglhaut-3-5t-neu-tuev-oldtimer-womo-310/3296612178-220-17962"
+      ]
+    }
+  }
+}

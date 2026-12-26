@@ -14,8 +14,8 @@ The 1989 engine programme brought the 2.9-litre five-cylinder 410 D. In the fina
 
 ## Installation
 
-1. [Download 900000611.zip](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-611/raw/refs/heads/main/production/900000611.zip).
-2. Extract the ZIP into `SovietRepublic/media_soviet/workshop_wip/`.
+1. [Download 900000611.tar.xz](https://github.com/Infiltrator-Projects/Mercedes-Benz-T1-611/raw/refs/heads/main/production/900000611.tar.xz).
+2. Extract the archive into `SovietRepublic/media_soviet/workshop_wip/`.
 3. Check that the file is at `workshop_wip/900000611/workshopconfig.ini`.
 
 ## Vehicles

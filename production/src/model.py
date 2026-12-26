@@ -606,7 +606,7 @@ def truck(tr,level):
             slab(fuel-.36,fuel+.36,.48,.91,.206,'iron',sides('shutter'),-w+.35)
     wheels(ax,r,w,not van or K.endswith('611'))
 
-def construct(k,v,level):
+def base_shape(k,v,level):
     global group,far,groups,tiny,key
     group='body';groups=defaultdict(list);key=k
     far=level.startswith('lod');tiny=level=='lod2'
@@ -723,3 +723,7 @@ def equipment(a,b,t,w,kind,level):
         rod((0,t+1.698,b-.312),(.524,t+2.087,mid),.129,'ruby',n,True)
         rod((.524,t+2.087,mid),(.633,t+.912,b-.738),.082,'steel',n,True)
         for d in [-1,1]:rod((.633,t+.912,b-.738),(.633+d*.271,t+.493,b-.738),.062,'iron',6)
+
+def construct(k, v, level):
+    from refit import refit
+    return refit(k, level, base_shape(k, v, level))
